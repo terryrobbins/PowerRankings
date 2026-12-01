@@ -57,35 +57,36 @@
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
      "accuracy": {
-      "games": 723,
-      "correct": 525,
-      "mae": 12.8,
+      "games": 792,
+      "correct": 576,
+      "mae": 12.7,
       "vegas_su": {
-       "games": 723,
-       "correct": 552
+       "games": 792,
+       "correct": 605
       },
       "model_su_lined": {
-       "games": 723,
-       "correct": 525
+       "games": 792,
+       "correct": 576
       },
       "ats": {
-       "games": 710,
-       "correct": 356
+       "games": 776,
+       "correct": 385
       },
       "ats_strong": {
-       "games": 427,
-       "correct": 203
+       "games": 454,
+       "correct": 218
       },
-      "vegas_mae": 11.6
+      "vegas_mae": 11.5
      }
     }
    },
    "latest": {
     "season": 2026,
-    "week": 12
+    "week": 13
    },
    "factors": [
     {
@@ -134,7 +135,7 @@
     "cupcake": 5,
     "luck": 5
    },
-   "updated": "2026-11-24T22:54+00:00"
+   "updated": "2026-12-01T03:36+00:00"
   },
   "nfl": {
    "seasons": {
@@ -194,35 +195,36 @@
       8,
       9,
       10,
-      11
+      11,
+      12
      ],
      "accuracy": {
-      "games": 146,
-      "correct": 94,
-      "mae": 10.1,
+      "games": 161,
+      "correct": 105,
+      "mae": 9.8,
       "vegas_su": {
-       "games": 146,
-       "correct": 99
+       "games": 161,
+       "correct": 110
       },
       "model_su_lined": {
-       "games": 146,
-       "correct": 94
+       "games": 161,
+       "correct": 105
       },
       "ats": {
-       "games": 141,
-       "correct": 74
+       "games": 155,
+       "correct": 83
       },
       "ats_strong": {
-       "games": 66,
-       "correct": 27
+       "games": 73,
+       "correct": 32
       },
-      "vegas_mae": 9.2
+      "vegas_mae": 9.0
      }
     }
    },
    "latest": {
     "season": 2026,
-    "week": 11
+    "week": 12
    },
    "factors": [
     {
@@ -264,8 +266,8 @@
     "recent": 10,
     "luck": 5
    },
-   "updated": "2026-11-24T22:54+00:00"
+   "updated": "2026-12-01T03:36+00:00"
   }
  },
- "updated": "2026-11-24T22:54+00:00"
+ "updated": "2026-12-01T03:36+00:00"
 }
