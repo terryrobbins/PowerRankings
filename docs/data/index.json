@@ -59,27 +59,28 @@
       11,
       12,
       13,
-      14
+      14,
+      15
      ],
      "accuracy": {
-      "games": 802,
-      "correct": 584,
+      "games": 803,
+      "correct": 585,
       "mae": 12.7,
       "vegas_su": {
-       "games": 802,
+       "games": 803,
        "correct": 613
       },
       "model_su_lined": {
-       "games": 802,
-       "correct": 584
+       "games": 803,
+       "correct": 585
       },
       "ats": {
-       "games": 786,
-       "correct": 391
+       "games": 787,
+       "correct": 392
       },
       "ats_strong": {
-       "games": 458,
-       "correct": 220
+       "games": 459,
+       "correct": 221
       },
       "vegas_mae": 11.5
      }
@@ -87,7 +88,7 @@
    },
    "latest": {
     "season": 2026,
-    "week": 14
+    "week": 15
    },
    "factors": [
     {
@@ -136,7 +137,7 @@
     "cupcake": 5,
     "luck": 5
    },
-   "updated": "2026-12-08T23:54+00:00"
+   "updated": "2026-12-15T10:36+00:00"
   },
   "nfl": {
    "seasons": {
@@ -198,35 +199,36 @@
       10,
       11,
       12,
-      13
+      13,
+      14
      ],
      "accuracy": {
-      "games": 176,
-      "correct": 115,
-      "mae": 9.9,
+      "games": 191,
+      "correct": 126,
+      "mae": 10.0,
       "vegas_su": {
-       "games": 176,
-       "correct": 118
+       "games": 191,
+       "correct": 128
       },
       "model_su_lined": {
-       "games": 176,
-       "correct": 115
+       "games": 191,
+       "correct": 126
       },
       "ats": {
-       "games": 170,
-       "correct": 91
+       "games": 185,
+       "correct": 99
       },
       "ats_strong": {
-       "games": 80,
-       "correct": 36
+       "games": 84,
+       "correct": 38
       },
-      "vegas_mae": 9.1
+      "vegas_mae": 9.3
      }
     }
    },
    "latest": {
     "season": 2026,
-    "week": 13
+    "week": 14
    },
    "factors": [
     {
@@ -268,8 +270,8 @@
     "recent": 10,
     "luck": 5
    },
-   "updated": "2026-12-08T23:54+00:00"
+   "updated": "2026-12-15T10:36+00:00"
   }
  },
- "updated": "2026-12-08T23:54+00:00"
+ "updated": "2026-12-15T10:36+00:00"
 }
