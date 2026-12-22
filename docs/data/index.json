@@ -137,7 +137,7 @@
     "cupcake": 5,
     "luck": 5
    },
-   "updated": "2026-12-21T21:29+00:00"
+   "updated": "2026-12-22T19:48+00:00"
   },
   "nfl": {
    "seasons": {
@@ -204,24 +204,24 @@
       15
      ],
      "accuracy": {
-      "games": 205,
+      "games": 206,
       "correct": 135,
       "mae": 9.9,
       "vegas_su": {
-       "games": 205,
+       "games": 206,
        "correct": 137
       },
       "model_su_lined": {
-       "games": 205,
+       "games": 206,
        "correct": 135
       },
       "ats": {
-       "games": 200,
-       "correct": 105
+       "games": 201,
+       "correct": 106
       },
       "ats_strong": {
-       "games": 90,
-       "correct": 41
+       "games": 91,
+       "correct": 42
       },
       "vegas_mae": 9.2
      }
@@ -271,8 +271,8 @@
     "recent": 10,
     "luck": 5
    },
-   "updated": "2026-12-21T21:29+00:00"
+   "updated": "2026-12-22T19:48+00:00"
   }
  },
- "updated": "2026-12-21T21:29+00:00"
+ "updated": "2026-12-22T19:48+00:00"
 }
